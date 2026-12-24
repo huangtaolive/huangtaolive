@@ -18,6 +18,7 @@
 
 - **核心专题仓库**：[huangtaolive/awesome-ai-short-drama](https://github.com/huangtaolive/awesome-ai-short-drama)
 - **官方 YouTube 频道**：[@huangtaodrama（黄桃短剧）](https://www.youtube.com/@huangtaodrama)
+- **官方 Telegram 频道**：[@huangtaodrama（每日 AI 短剧与动态漫片单）](https://t.me/s/huangtaodrama)
 - **AI短剧在线专区**：[全网爆款 AI短剧](https://huangtao.live/ai-duanju/)
 - **动态漫剧在线专区**：[入画漫剧专区](https://huangtao.live/ai-manju/)
 
